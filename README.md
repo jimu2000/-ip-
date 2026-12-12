@@ -1,4 +1,4 @@
-# 🌍 根据 IP 同步时间与区域
+# 🌍 根据 IP 同步时区与区域
 
 [English](README_EN.md) | 中文
 
